@@ -2,9 +2,9 @@
 
 Official implementation of **World Model-Based Experience Transfer for Robust and Sample-efficient Reinforcement Learning** by Mintae Kim and Koushil Sreenath (L4DC 2026). [Paper](https://proceedings.mlr.press/v331/kim26a.html) · [arXiv](https://arxiv.org/abs/2604.08958v3)
 
-![Source rollout filtering, target policy paths, and adaptive replay in the 2D WOMBET demo](media/demo.png)
+![WOMBET workflow showing model-based prior generation, adaptive target replay, and observed target data feeding back into the world model](media/wombet-workflow.png)
 
-The CPU demo transfers experience between two 2D point-mass tasks with shared dynamics and different starts and goals. The figure comes from one demo run with seed 7.
+The CPU demo transfers experience between two 2D point-mass tasks with shared dynamics and different starts and goals.
 
 ## Run the demo
 
@@ -18,7 +18,7 @@ python -m wombet train --output runs/demo
 python -m wombet evaluate runs/demo/policy.pt
 ```
 
-Training writes the policy, evaluation metrics, per-trajectory filter decisions, and `demo.png` to `runs/demo/`. Use `python -m wombet train --help` to change the seed or training budget.
+Training writes the policy, evaluation metrics, per-trajectory filter decisions, and `demo.png` to `runs/demo/`. Use `python -m wombet train --help` to change the seed or training budget. [See the demo results for seed 7.](media/demo.png)
 
 ## How it works
 
