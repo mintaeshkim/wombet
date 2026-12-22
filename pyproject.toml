@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wombet"
+version = "0.1.0"
+description = "World Model-Based Experience Transfer for offline-to-online reinforcement learning"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.4,<3", "matplotlib>=3.8,<4"]
+
+[project.urls]
+Paper = "https://proceedings.mlr.press/v331/kim26a.html"
+
+[tool.setuptools]
+packages = ["wombet"]
